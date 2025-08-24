@@ -1,0 +1,100 @@
+[
+    {
+        "resource": "leagues",
+        "id": 1,
+        "name": "Chennai Super Kings",
+        "year": "2011",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Chennai-Super-Kings-IPL-2011-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 2,
+        "name": "Kolkata Knight Riders",
+        "year": "2012",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Kolkata-Knight-Riders-IPL-2012-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 3,
+        "name": "Mumbai Indians",
+        "year": "2013",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Mumbai-Indians-ipl-2013-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 4,
+        "name": "Mumbai Indians",
+        "year": "2013",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Mumbai-Indians-ipl-2013-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 5,
+        "name": "Kolkata Knight Riders",
+        "year": "2014",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Kolkata-Knight-Riders-ipl-2014-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 6,
+        "name": "Mumbai Indians",
+        "year": "2015",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Mumbai-Indians-IPL-2015-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 7,
+        "name": "Sunrisers Hyderabad",
+        "year": "2016",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Sunrisers-Hyderabad-IPL-2016-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 8,
+        "name": "Mumbai Indians",
+        "year": "2017",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Mumbai-Indians-IPL-2015-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 9,
+        "name": "Chennai Super Kings",
+        "year": "2018",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Chennai-Super-Kings-IPL-2011-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 10,
+        "name": "Mumbai Indians",
+        "year": "2019",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Mumbai-Indians-IPL-2015-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 11,
+        "name": "Mumbai Indians",
+        "year": "2020",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Mumbai-Indians-IPL-2015-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 12,
+        "name": "Chennai Super Kings",
+        "year": "2021",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Chennai-Super-Kings-IPL-2011-winner.jpg"
+      },
+      {
+        "resource": "leagues",
+        "id": 12,
+        "name": "Gujrat Titans",
+        "year": "2022",
+        "image_path": "https://c.ndtvimg.com/2022-05/0eb9v4l_gujarat-titans-bcci_625x300_30_May_22.jpg?im=FaceCrop,algorithm=dnn,width=806,height=605"
+      },
+      {
+        "resource": "leagues",
+        "id": 14,
+        "name": "Chennai Super Kings",
+        "year": "2023",
+        "image_path": "https://img.cricketnmore.com/uploads/gallery/Chennai-Super-Kings-IPL-2011-winner.jpg"
+      }
+  ]

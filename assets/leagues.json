@@ -1,0 +1,68 @@
+[
+    {
+        "resource": "leagues",
+        "id": 1,
+        "season_id": 1290,
+        "country_id": 99471,
+        "name": "Indian Premeir League",
+        "code": "T20I",
+        "image_path": "https://cdn.sportmonks.com/images/cricket/leagues/1/1.png",
+        "type": "phase",
+        "updated_at": "2023-12-30T11:09:21.000000Z"
+      },
+    {
+      "resource": "leagues",
+      "id": 3,
+      "season_id": 1292,
+      "country_id": 99474,
+      "name": "Twenty20 International",
+      "code": "T20I",
+      "image_path": "https://cdn.sportmonks.com/images/cricket/leagues/3/3.png",
+      "type": "phase",
+      "updated_at": "2023-12-30T11:09:21.000000Z"
+    },
+    {
+      "resource": "leagues",
+      "id": 5,
+      "season_id": 1349,
+      "country_id": 98,
+      "name": "Big Bash League",
+      "code": "BBL",
+      "image_path": "https://cdn.sportmonks.com/images/cricket/leagues/5/5.png",
+      "type": "league",
+      "updated_at": "2023-07-07T21:33:29.000000Z"
+    },
+    {
+        "resource": "leagues",
+        "id": 8,
+        "season_id": 1490,
+        "country_id": 149,
+        "name": "Pakistan League",
+        "code": "T20C",
+        "image_path": "https://cdn.sportmonks.com/images/cricket/leagues/8/8.png",
+        "type": "league",
+        "updated_at": "2023-12-21T18:21:13.000000Z"
+      },
+      {
+        "resource": "leagues",
+        "id": 9,
+        "season_id": 1499,
+        "country_id": 146,
+        "name": "Bangladesh Premeir League",
+        "code": "T20C",
+        "image_path": "https://cdn.sportmonks.com/images/cricket/leagues/9/9.png",
+        "type": "league",
+        "updated_at": "2023-12-21T18:21:13.000000Z"
+      },
+    {
+      "resource": "leagues",
+      "id": 10,
+      "season_id": 1496,
+      "country_id": 146,
+      "name": "CSA T20 Challenge",
+      "code": "T20C",
+      "image_path": "https://cdn.sportmonks.com/images/cricket/leagues/10/10.png",
+      "type": "league",
+      "updated_at": "2023-12-21T18:21:13.000000Z"
+    }
+  ]
